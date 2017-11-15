@@ -59,3 +59,17 @@ Ooh, a different way the error got to us!
 When JAMESCRIPT first starts it has to decide whether to use the canvas or WebGL rendering. On tablets and mobiles WebGL is often slower than the canvas, so JAMESCRIPT needs to use the canvas then. But on computers WebGL is faster, so it's best to use it then.
 
 It decides by having some sprites and then measuring the FPS, the problem is, there aren't any textures for the speedtest sprites.
+
+So, let's load a texture...
+
+`Assets = {
+    "imgs": [
+        {
+            "id": "FadeDot",
+            "src": "fade.png"
+        }
+    ],
+    "scripts": []
+}`
+
+**Note:** The fade.png image is already in assets/imgs, that's why you don't need to paint it.
