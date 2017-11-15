@@ -22,9 +22,13 @@ Your server is now running and set up, to get to it open a new tab and the serve
 3) Give the webpage a title.
 4) Add a "p" element with the id of "game". (This will be where the game canvas will be placed. 
 5) Load the following scripts: (in this order)
+
   • phaser.min.js
+
   • main.js
+
   • jamescript.js
+
 **Note:** Phaser and JAMESCRIPT are in "assets/scripts", I recommend that you put main.js in there too.
 
 If you go back to your webpage and reload you will notice there still isn't anything there. But, if you open the JavaScript console you should have an error: "Uncaught Error: JAMESCRIPT: Fatal Error: Assets has not been defined."
