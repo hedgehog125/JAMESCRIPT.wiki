@@ -72,4 +72,6 @@ So, let's load a texture...
     "scripts": []
 }`
 
-**Note:** The fade.png image is already in assets/imgs, that's why you don't need to paint it.
+**Notes:** 
+When you add a new texture you can remove this asset, just make sure that the file remains.
+The fade.png image is already in assets/imgs, that's why you don't need to paint it.
