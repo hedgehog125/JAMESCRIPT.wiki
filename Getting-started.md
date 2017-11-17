@@ -99,4 +99,4 @@ And reload...
 
 All fixed.
 
-Now, you probably want to make some sprites. Click [here](-URL-) for a tutorial on making sprites.
+Now, you probably want to make some sprites. Click [here](https://github.com/hedgehog125/JAMESCRIPT/wiki/Adding-sprites) for a tutorial on making sprites.
