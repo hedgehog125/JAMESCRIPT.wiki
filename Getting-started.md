@@ -75,3 +75,28 @@ So, let's load a texture...
 **Notes:** 
 When you add a new texture you can remove this asset, just make sure that the file remains.
 The fade.png image is already in assets/imgs, that's why you don't need to paint it.
+
+
+And reload...
+
+Yay, no error!
+
+But, the page is too long and has a scroll bar. So, let's add some css:
+
+`
+<p hidden id="game" style="position: absolute;
+    top:0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+"></p><br>
+`
+
+Replace your existing gameFrame element with this, also note that the GameFrame is hidden. This is so that JAMESCRIPT will only show it when it's ready.
+
+And reload...
+
+All fixed.
+
+Now, you probably want to make some sprites. Click [here](-URL-) for a tutorial on making sprites.
