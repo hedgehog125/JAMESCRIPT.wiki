@@ -23,11 +23,9 @@ Your server is now running and set up, to get to it open a new tab and the serve
 4) Add a "p" element with the id of "game". (This will be where the game canvas will be placed. 
 5) Load the following scripts: (in this order)
 
-  • phaser.min.js
-
-  • main.js
-
-  • jamescript.js
+  * phaser.min.js
+  * main.js
+  * jamescript.js
 
 **Note:** Phaser and JAMESCRIPT are in "assets/scripts", I recommend that you put main.js in there too.
 
