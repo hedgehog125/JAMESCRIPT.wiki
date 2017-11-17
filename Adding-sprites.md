@@ -10,3 +10,6 @@ Your whole game is defined in the JSON, so that's where we will be adding our sp
     * "y" : `<whatever y position>`
     * "id": `<an id for the sprite>`
     * "cos": `<the id for the image that the sprite will use>` (see [here](https://github.com/hedgehog125/JAMESCRIPT/wiki/Adding-costumes))
+
+So for an example:
+`{"x":100, "y":100, "cos":"Fade_Dot", "id":"Dot"}`
