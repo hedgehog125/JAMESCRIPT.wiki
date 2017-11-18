@@ -13,3 +13,17 @@ Your whole game is defined in the JSON, so that's where we will be adding our sp
 
 So for an example:
 `{"x":100, "y":100, "cos":"Fade_Dot", "id":"Dot"}`
+
+And reload...
+
+Nothing.
+There are two reasons why... 
+1. The sprite is black and the background is black.
+2. The sprite isn't showing.
+
+# Why is it not showing?
+
+JAMESCRIPT works in game states to help you organise your sprites.
+A sprite will hide if it isn't given a init script for the state because it knows that it isn't active then.
+So, we have to make a reset script...
+`{"scripts":{"init":[{"code":null, "stateToRun":["game"]}]},"x":100, "y":100, "cos":"Fade_Dot", "id":"Dot"}`
