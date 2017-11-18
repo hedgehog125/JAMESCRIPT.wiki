@@ -43,4 +43,4 @@ Add a new property in Assets called "prescript" with the value of a function con
 Now set the code on the init script for the sprite to null, as the background colour change is in the prescript now...
 `{"scripts":{"init":[{"code":null, "stateToRun":["game"]}]},"x":100, "y":100, "cos":"Fade_Dot", "id":"Dot"}`
 
-You probably want your sprites to do something, so have a look at [this](-URL-).
+You probably want your sprites to do something, so have a look at [this](https://github.com/hedgehog125/JAMESCRIPT/wiki/Scripts-for-sprites).
