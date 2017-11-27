@@ -11,7 +11,7 @@ The first thing you need to do is start a LAN server. I use python for this, as 
 4) Use cd and ls to get to your downloaded repo. (ls to list the contents of the current directory and cd to go to other directories)
 5) Run the following command: "python -m SimpleHTTPServer" (without the quotes), you can also specify a port by adding a number to the end. E.g: "python -m SimpleHTTPServer 7000" the default is 8000.
 
-Your server is now running and set up, to get to it open a new tab and the server will have said something like this: Serving HTTP on [ip] port [port] ... simply put the ip and the port into the tab separated by ":". It will look something like this: <ip>:<port>.
+Your server is now running and set up, to get to it open a new tab and the server will have said something like this: `Serving HTTP on <ip> port <port> ...` simply put the ip and the port into the tab separated by ":". It will look something like this: `<ip>:<port>`.
 
 **Note:** You may want to bookmark the tab as it will make things easier later.
 
