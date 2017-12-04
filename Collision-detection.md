@@ -19,4 +19,15 @@ How to use it...
 
 Try testing this. It should work, but it's slow. Enter `colision.lastColision.time` into the console and see what I mean. Sometimes it takes 0.02 seconds, which is way too long. This is because it's testing every pixel, so we need to change the resolution...
 
-Change the collision bit to `colision.touchingSprite(<Sprite id>, null, 3)`. The null is the criteria (we'll cover it in a second) and the 3 is the resolution. By changing the resolution from 1 to 3 we're performing collisions on a canvas that is 3x smaller, so it will be faster.
+Change the collision bit to `colision.touchingSprite(<Sprite id>, null, 3)`. (or `colision.touchingClones(<Sprite id>, null, 3)`)  The null is the criteria (we'll cover it in a second) and the 3 is the resolution. By changing the resolution from 1 to 3 we're performing collisions on a canvas that is 3x smaller, so it will be faster.
+
+
+# Criteria
+
+Criteria is the second argument to all of these functions and it's basically just a function that decides whether or not to notice the collision.
+It could be very useful in a game if you wanted to see if the player was touching a certain type of enemy.
+
+Example...
+
+`touchingClones("Enemies", function(hit){return hit.vars.type == 2}`
+**Note:** You can do anything in the function, just as long as it returns true or false at the end.
